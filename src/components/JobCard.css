@@ -1,0 +1,83 @@
+/* Job list / card basics */
+.page-jobs .page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+ 
+.page-jobs .search-row {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+ 
+.jobs-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+}
+ 
+/* JobCard styles */
+.job-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.9rem;
+  border: 1px solid #e6e6e6;
+  border-radius: 6px;
+  background: #fff;
+}
+ 
+.job-card-left {
+  max-width: 75%;
+}
+ 
+.job-title {
+  margin: 0 0 0.2rem 0;
+  font-size: 1.05rem;
+}
+ 
+.job-link {
+  color: #0b5ed7;
+  text-decoration: none;
+}
+ 
+.job-company {
+  font-size: 0.9rem;
+  color: #444;
+}
+ 
+.job-location {
+  font-size: 0.85rem;
+  color: #666;
+}
+ 
+.job-card-right {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5rem;
+}
+ 
+.job-salary {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+ 
+.btn {
+  background: #0b5ed7;
+  color: #fff;
+  padding: 0.45rem 0.75rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+ 
+.btn-sm {
+  padding: 0.35rem 0.5rem;
+  font-size: 0.9rem;
+}
